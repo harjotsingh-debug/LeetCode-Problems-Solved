@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0042-trapping-rain-water) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0217-contains-duplicate) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0151-reverse-words-in-a-string) |
