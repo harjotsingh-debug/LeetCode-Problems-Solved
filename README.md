@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0207-course-schedule) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0079-word-search) |
 | [0120-triangle](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0542-01-matrix) |
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0115-distinct-subsequences) |
@@ -345,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/harjotsingh-debug/LeetCode-Problems-Solved/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
